@@ -32,7 +32,7 @@ modules:
                   - "--no-sandbox"
         lucatume\WPBrowser\Module\WPDb:
             dbUrl: '%WORDPRESS_DB_URL%'
-            dump: 'tests/wpbrowser/Support/Data/dump.sql'
+            dump: 'Support/Data/dump.sql'
             populate: true
             cleanup: true
             reconnect: false

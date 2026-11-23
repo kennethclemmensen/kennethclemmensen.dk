@@ -1,14 +1,14 @@
 namespace: Tests
 support_namespace: Support
 paths:
-    tests: tests/wpbrowser
-    output: tests/wpbrowser/_output
-    data: tests/wpbrowser/Support/Data
-    support: tests/wpbrowser/Support
-    envs: tests/wpbrowser/_envs
+    tests: .
+    output: _output
+    data: Support/Data
+    support: Support
+    envs: _envs
 actor_suffix: Tester
 params:
-    - tests/wpbrowser/.env
+    - .env
 extensions:
     enabled:
         - Codeception\Extension\RunFailed
