@@ -2,7 +2,7 @@
 # This file is distributed under the same license as the WordPress - 7.1.x - Development - Administration package.
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-05-15 04:18:54+0000\n"
+"PO-Revision-Date: 2026-11-21 05:44:52+0000\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
@@ -36,6 +36,231 @@ msgstr "1"
 msgctxt "default GMT offset or timezone string"
 msgid "0"
 msgstr "Europe/Copenhagen"
+
+#: wp-admin/includes/comment.php:259 wp-admin/includes/comment.php:283
+msgid "Sorry, you are not allowed to move this comment to that post."
+msgstr "Beklager, du har ikke tilladelse til at flytte denne kommentar til dette indlæg."
+
+#: wp-admin/includes/comment.php:89
+msgid "The comment type cannot be changed."
+msgstr "Kommentartypen kan ikke ændres."
+
+#: wp-admin/users.php:757
+msgid "Users could not be deleted because no user was selected for content reassignment."
+msgstr "Brugere kunne ikke slettes, fordi der ikke var valgt en bruger til indholds-tilknytning."
+
+#. translators: 1: User login. 2: User ID
+#: wp-admin/users.php:404
+msgid "%1$s (ID #%2$s): This user does not have any content."
+msgstr "%1$s (ID #%2$s): Denne bruger har ikke noget indhold."
+
+#: wp-admin/user-edit.php:384
+msgid "Disable infinite scrolling in the Media Library grid view"
+msgstr "Deaktiver uendelig rulning i gittervisningen i mediebiblioteket"
+
+#: wp-admin/user-edit.php:381
+msgid "Infinite Scrolling"
+msgstr "uendelig rulning"
+
+#: wp-admin/upload.php:193
+msgid "Use the buttons at the top of the dialog, or <code>alt</code>/<code>option</code> plus the left or right arrow keys on your keyboard, to navigate between media items quickly."
+msgstr "Brug knapperne øverst i dialogen eller <code>alt</code>/<code>option</code> plus venstre eller højre piletast på dit tastatur til hurtigt at navigere mellem medieemner."
+
+#: wp-admin/themes.php:137
+msgid "Use the buttons at the top of the dialog, or <code>alt</code>/<code>option</code> plus the left or right arrow keys on your keyboard, to navigate between themes quickly."
+msgstr "Brug knapperne øverst i dialogen eller <code>alt</code>/<code>option</code> plus piletasterne til venstre eller højre på dit tastatur til hurtigt at navigere mellem temaer."
+
+#: wp-admin/themes.php:136
+msgid "Click on a theme to open the Theme Details dialog and see the theme name, version, author, description, tags, and the Delete link."
+msgstr "Klik på et tema for at åbne dialogen Temaoplysninger og se temanavn, version, forfatter, beskrivelse, tags og linket Slet."
+
+#. translators: Hidden accessibility text.
+#: wp-admin/site-health.php:176
+msgid "Show or hide extra menu items"
+msgstr "Vis eller skjul ekstra menupunkter"
+
+#: wp-admin/post.php:120
+msgid "Draft created successfully."
+msgstr "Kladde oprettet uden problemer."
+
+#: wp-admin/post.php:103
+msgid "Cannot create a draft post with empty title and content."
+msgstr "Kan ikke oprette et udkast uden titel og indhold."
+
+#: wp-admin/options-reading.php:184
+msgid "Number of recent items shown in syndication feeds"
+msgstr "Antal seneste emner vist i syndikeringsfeeds"
+
+#: wp-admin/options-reading.php:178
+msgid "Number of recent posts shown on archive pages"
+msgstr "Antal seneste indlæg vist på arkivsider"
+
+#: wp-admin/options-privacy.php:86
+msgid "No Privacy Policy page is currently set."
+msgstr "Der er i øjeblikket ikke sat en Privatlivspolitik-side."
+
+#: wp-admin/options-privacy.php:83
+msgid "Privacy Policy page removed."
+msgstr "Privatlivspolitik-side fjernet."
+
+#: wp-admin/options-discussion.php:187
+msgid "(A common characteristic of comment spam is a large number of hyperlinks.)"
+msgstr "(En almindelig egenskab ved kommentarspam er et stort antal hyperlinks.)"
+
+#: wp-admin/options-discussion.php:185
+msgid "Number of links to allow in a comment before holding for moderation:"
+msgstr "Antal links, der skal tillades i en kommentar, før den sættes i moderation:"
+
+#: wp-admin/options-connectors.php:31
+msgid "The Connectors screen requires JavaScript. Please enable JavaScript in your browser settings to manage your connectors."
+msgstr "„Skærmen Connectors kræver JavaScript. Aktivér JavaScript i dine browserindstillinger for at administrere dine connectors.“"
+
+#: wp-admin/includes/template.php:1423 wp-admin/includes/template.php:1430
+msgid "Show or hide panel"
+msgstr "Vis eller skjul panel"
+
+#: wp-admin/includes/ms.php:997 wp-admin/users.php:434
+msgid "Select a user to attribute the content to."
+msgstr "Vælg en bruger for at tilknytte indholdet."
+
+#: wp-admin/includes/ms.php:995 wp-admin/users.php:432
+msgid "Attribute all content to another user."
+msgstr "Tilskriv al indhold til en anden bruger."
+
+#: wp-admin/includes/ms.php:977
+msgid "This user does not have any content."
+msgstr "Brugeren har ingen indhold."
+
+#. translators: 1: User login, 2: User ID.
+#: wp-admin/includes/ms.php:921 wp-admin/users.php:418
+msgid "%1$s (ID #%2$s): What should be done with the content owned by this user?"
+msgstr "„%1$s (ID #%2$s): Hvad skal der gøres med det indhold, som denne bruger ejer?“"
+
+#: wp-admin/includes/comment.php:193
+msgid "The comment cannot be moved there because it or its replies would exceed the maximum threading depth."
+msgstr "Kommentar kan ikke flyttes derhen, fordi kommentaren eller dens svar vil overskride den maksimale dybde for trådning."
+
+#: wp-admin/includes/comment.php:156
+msgid "A comment cannot be a reply to one of its own replies."
+msgstr "En kommentar kan ikke være et svar på en af dens egne kommentarer."
+
+#: wp-admin/includes/comment.php:146
+msgid "Invalid parent comment."
+msgstr "Ugyldig overordnet kommentar."
+
+#: wp-admin/includes/comment.php:130
+msgid "A comment cannot be a reply to itself."
+msgstr "En kommentar kan ikke være et svar til sig selv."
+
+#: wp-admin/includes/comment.php:126
+msgid "The comment parent cannot be changed because threaded comments are disabled."
+msgstr "Kommentarens overordnede kan ikke ændres, fordi indlejrede kommentarer er deaktiveret."
+
+#. translators: Privacy policy tutorial.
+#: wp-admin/includes/class-wp-privacy-policy-content.php:612
+msgid "Where applicable, European data protection law requires personal data of individuals in the European Union or European Economic Area, and other personal data subject to that law, to be protected when transferred outside the European Union or European Economic Area. In addition to listing where the data is transferred, you should explain the legal basis and safeguards relied on for the transfer, such as an adequacy decision, Standard Contractual Clauses, or Binding Corporate Rules. You should also describe any supplementary measures used where relevant."
+msgstr "Hvor det er relevant, kræver europæisk databeskyttelseslov, at personoplysninger om enkeltpersoner i Den Europæiske Union eller Det Europæiske Økonomiske Samarbejdsområde og andre personoplysninger, der er omfattet af den lov, beskyttes, når de overføres uden for Den Europæiske Union eller Det Europæiske Økonomiske Samarbejdsområde. Ud over at angive, hvor dataene overføres hen, bør du forklare det retlige grundlag og de foranstaltninger, der er lagt til grund for overførslen, såsom en tilstrækkelighedsafgørelse, standardkontraktbestemmelser eller bindende virksomhedsregler. Du bør også beskrive eventuelle supplerende foranstaltninger, der anvendes, hvor det er relevant."
+
+#. translators: %s: Parent post title.
+#: wp-admin/includes/class-wp-posts-list-table.php:1216
+#: wp-admin/includes/class-wp-posts-list-table.php:1222
+msgid "Child of %s"
+msgstr "Under %s"
+
+#. translators: Number is a fixed value. This is default text when no items are
+#. found.
+#: wp-admin/includes/class-wp-list-table.php:1033
+msgid "0 items"
+msgstr "0 emner"
+
+#: wp-admin/font-library.php:32
+msgid "The Fonts screen requires JavaScript. Please enable JavaScript in your browser settings to install and manage fonts."
+msgstr "Skærmbilledet Skrifttyper kræver JavaScript. Aktivér JavaScript i dine browserindstillinger for at installere og administrere skrifttyper."
+
+#. translators: Option in the parent comment dropdown, meaning the comment has
+#. no parent.
+#: wp-admin/edit-form-comment.php:320
+msgid "None (top-level comment)"
+msgstr "Ingen (topniveau-kommentar)"
+
+#. translators: Hidden accessibility text.
+#: wp-admin/edit-form-comment.php:312 wp-admin/edit-form-comment.php:315
+msgid "Parent comment"
+msgstr "Overordnet kommentar"
+
+#. translators: Hidden accessibility text.
+#: wp-admin/edit-form-comment.php:305
+msgid "Edit parent comment"
+msgstr "Rediger overordnet kommentar"
+
+#: wp-admin/customize.php:278
+msgctxt "label for responsive previews group"
+msgid "Responsive Views"
+msgstr "Responsive visninger"
+
+#: wp-admin/about.php:264
+msgid "WordPress 7.1 continues to polish accessibility across WordPress Core and Gutenberg, advancing the goals to meet accessibility standards. In this release, high impact changes include the new accessible tooltips API, improved predictability for screen readers, and improved labeling in many places in the admin. The editor adds extensive improvements to navigation and interaction."
+msgstr "WordPress 7.1 fortsætter med at forbedre tilgængeligheden i WordPress Core og Gutenberg og rykker dermed målene tættere på at opfylde tilgængelighedsstandarderne. I denne udgivelse omfatter højimpact-ændringer blandt andet den nye accessible tooltips API, forbedret forudsigelighed for skærmlæsere og forbedret mærkning mange steder i admin. Redaktøren tilføjer omfattende forbedringer til navigation og interaktion."
+
+#: wp-admin/about.php:255
+msgid "Image compression, resizing, and thumbnail generation now happen in the browser, via a WebAssembly build of libvips, so large uploads won&#8217;t hit PHP memory limits or time out on shared hosts. This also frees up server CPU and memory, while producing smaller files for visitors. Media handling includes built-in support for AVIF, HEIC and HDR gain maps."
+msgstr "Billedkomprimering, resizing og thumbnail-generering sker nu i browseren via en WebAssembly-version af libvips, så store overførsler ikke rammer PHP-hukommelsesgrænser eller timeout på shared hosting. Det frigør også serverens CPU og hukommelse, samtidig med at der produceres mindre filer til besøgende. Mediehåndtering inkluderer indbygget support til AVIF, HEIC og HDR gain maps."
+
+#: wp-admin/about.php:254
+msgid "Improved media handling"
+msgstr "Forbedret mediehåndtering"
+
+#: wp-admin/about.php:239
+msgid "Notes now support rich text and @mentions. Add bold, italic, code, and links so feedback reads clearly. Type &#8220;@&#8221; to pull up a list of collaborators to tag the right person directly, with built-in email notifications. Leave a note on a specific text selection instead of an entire block. Start more than one conversation on the same block. Collapse long notes to keep the margin tidy."
+msgstr "“Noter understøtter nu formateret tekst og @-mentions. Tilføj fed, kursiv, kode og links, så feedback læses klart. Skriv “@” for at få en liste over medvirkende frem, så du kan tagge den rigtige person direkte, med indbyggede e-mailnotifikationer. Skriv en note om en specifik tekstmarkering i stedet for en hel blok. Start flere end én samtale i den samme blok. Sammenfold lange noter for at holde marginen ryddelig.”"
+
+#: wp-admin/about.php:238
+msgid "More ways to leave feedback."
+msgstr "Flere måder at give feedback på."
+
+#: wp-admin/about.php:236
+msgid "Inline notes with mentions and rich text"
+msgstr "Indlejrede noter med omtaler og formateret tekst"
+
+#: wp-admin/about.php:219
+msgid "A new media editor modal replaces the old inline cropping tool, bringing freeform and aspect-ratio cropping, flip, precise rotation, and metadata editing together in a single streamlined workflow. The familiar Crop button still gets you there, now opening a dedicated space to crop, rotate, and adjust images before publishing."
+msgstr "En ny modal til medieeditoren erstatter det gamle indbyggede beskæringsværktøj og samler fri beskæring og beskæring efter billedformat, spejling, præcis rotation og redigering af metadata i et enkelt, strømlinet arbejdsgang. Den velkendte Beskær-knap fører dig stadig derhen, men åbner nu et dedikeret område, hvor du kan beskære, rotere og justere billeder, før du udgiver."
+
+#: wp-admin/about.php:218
+msgid "One dedicated workflow for editing your images."
+msgstr "Én dedikeret arbejdsgang til redigering af dine billeder."
+
+#: wp-admin/about.php:216
+msgid "A new way to crop"
+msgstr "En ny måde at beskære"
+
+#: wp-admin/about.php:209
+msgid "The admin bar now stays with you across all editors, so you always know where you are. The admin bar also gets a small visual refresh."
+msgstr "Admin-panelet følger nu med på tværs af alle redaktører, så du altid ved, hvor du er. Admin-panelet får også et lille visuelt løft."
+
+#: wp-admin/about.php:208
+msgid "Consistent navigation, from dashboard to editor."
+msgstr "Konsistent navigation, fra kontrolpanel til editor."
+
+#: wp-admin/about.php:206
+msgid "Admin bar, now in every editor"
+msgstr "Admin-panel, nu i enhver editor"
+
+#: wp-admin/about.php:189
+msgid "WordPress 7.1 takes a major step toward built-in responsive design. Set how a block looks at different screen sizes directly in the editor, for both Global Styles and individual blocks, all without writing custom CSS."
+msgstr "WordPress 7.1 tager et stort skridt mod indbygget responsivt design. Angiv, hvordan en blok ser ud ved forskellige skærmstørrelser direkte i editoren—både for globale stilarter og for individuelle blokke—alt sammen uden at skrive tilpasset CSS."
+
+#: wp-admin/about.php:188
+msgid "Style content your way, on every screen."
+msgstr "Tilpas indholdet efter din stil på alle skærme."
+
+#: wp-admin/about.php:186
+msgid "Apply responsive styles"
+msgstr "Anvend responsive styles"
+
+#: wp-admin/about.php:180
+msgid "WordPress 7.1 makes styling and collaborating easier. Style how all blocks look across screen sizes and how the Button block responds to hover, focus, and active states, all without writing custom CSS. A streamlined media editor brings cropping, rotation, and metadata editing together in one workflow. Notes now support rich text and @mentions, and the admin bar travels with you into every editor, so the tools you rely on stay with you wherever you&#8217;re working."
+msgstr "WordPress 7.1 gør det nemmere at style og samarbejde. Du kan styre, hvordan alle blokke ser ud på tværs af skærmstørrelser, og hvordan knapblokken reagerer på hover, fokus og aktive tilstande — alt sammen uden at skrive brugerdefineret CSS. En strømlinet medieeditor samler beskæring, rotation og redigering af metadata i ét arbejdsgang. Noter understøtter nu formateret tekst og @mentions, og admin-panelet følger med dig ind i hver eneste editor, så de værktøjer, du er afhængig af, bliver ved med at være der, uanset hvor du arbejder."
 
 #: wp-admin/customize.php:213 wp-admin/includes/class-custom-background.php:282
 #: wp-admin/includes/class-custom-image-header.php:553
@@ -565,12 +790,12 @@ msgid "Skip to Editor"
 msgstr "Spring til editor"
 
 #. translators: %s: WordPress version number.
-#: wp-admin/about.php:294
+#: wp-admin/about.php:359
 msgid "WordPress %s Field Guide"
 msgstr "WordPress %s feltguide"
 
 #. translators: %s: WordPress version number.
-#: wp-admin/about.php:267
+#: wp-admin/about.php:332
 msgid "WordPress %s Release Notes"
 msgstr "WordPress %s udgivelsesnoter"
 
@@ -678,6 +903,11 @@ msgstr "Autoloadede indstillinger er acceptable"
 msgid "Autoloaded options are configuration settings for plugins and themes that are automatically loaded with every page load in WordPress. Having too many autoloaded options can slow down your site."
 msgstr "Autoloadede indstillinger er konfigurationsindstillinger for plugins og temaer, der automatisk indlæses med hver sideindlæsning i WordPress. At have for mange autoloaded indstillinger kan gøre dit websted langsommere."
 
+#. translators: Localized Support reference.
+#: wp-admin/includes/class-wp-site-health.php:2571
+msgid "https://developer.wordpress.org/advanced-administration/performance/optimization/#object-caching"
+msgstr "https://developer.wordpress.org/advanced-administration/performance/optimization/#object-caching"
+
 #: wp-admin/includes/class-wp-site-health.php:2462
 msgid "https://developer.wordpress.org/advanced-administration/performance/optimization/#caching"
 msgstr "https://developer.wordpress.org/advanced-administration/performance/optimization/#caching"
@@ -724,7 +954,7 @@ msgstr "Hvis du er plugin-skaber, kan du få mere at vide om <a href=\"https://d
 msgid "If you are a plugin author, you can learn more about <a href=\"https://developer.wordpress.org/plugins/privacy/adding-the-personal-data-eraser-to-your-plugin/\">how to add the Personal Data Eraser to a plugin</a>."
 msgstr "Hvis du er plugin-skaber, kan du få mere at vide om <a href=\"https://developer.wordpress.org/plugins/privacy/adding-the-personal-data-eraser-to-your-plugin/\">hvordan du tilføjer Personal Data Eraser til et plugin</a>."
 
-#: wp-admin/about.php:220
+#: wp-admin/about.php:285
 msgid "See everything new"
 msgstr "Se alt, hvad der er nyt"
 
@@ -734,11 +964,11 @@ msgid "https://wordpress.org/download/releases/%s/"
 msgstr "https://wordpress.org/download/releases/%s/"
 
 #. translators: %s: Version number.
-#: wp-admin/about.php:212
+#: wp-admin/about.php:277
 msgid "For a comprehensive overview of all the new features and enhancements in WordPress %s, please visit the feature-showcase website."
 msgstr "For et samlet overblik over alle de nye funktioner og forbedringer i WordPress %s, besøg venligst webstedet for funktionspræsentationer."
 
-#: wp-admin/about.php:206
+#: wp-admin/about.php:271
 msgid "And much more"
 msgstr "Og meget mere"
 
@@ -944,12 +1174,12 @@ msgid "When using Bulk Edit, you can change the metadata (categories, author, et
 msgstr "Når du bruger Masseredigering, kan du ændre metadata (kategorier, forfatter osv.) for alle valgte indlæg på én gang. Hvis du vil fjerne et indlæg fra grupperingen, skal du bare klikke på knappen %s<span class=\"screen-reader-text\">remove</span> ved siden af navnet i området Bulk Edit, der vises."
 
 #. translators: %s: WordPress version number.
-#: wp-admin/about.php:277
+#: wp-admin/about.php:342
 msgid "Read the WordPress %s Release Notes for information on installation, enhancements, fixed issues, release contributors, learning resources, and the list of file changes."
 msgstr "Læs WordPress %s udgivelsesnote for information om installation, forbedringer, rettede problemer, bidragydere til udgivelsen, læringsressourcer og listen over filændringer."
 
 #. translators: %s: WordPress version number.
-#: wp-admin/about.php:304
+#: wp-admin/about.php:369
 msgid "Explore the WordPress %s Field Guide. Learn about the changes in this release with detailed developer notes to help you build with WordPress."
 msgstr "Gå på opdagelse i WordPress %s feltguide. Lær om ændringerne i denne udgivelse med detaljerede udviklernoter, der hjælper dig med at bygge med WordPress."
 
@@ -1432,7 +1662,7 @@ msgid "Be the future of WordPress"
 msgstr "Vær fremtiden for WordPress"
 
 #. translators: 1: Learn WordPress link, 2: Workshops link.
-#: wp-admin/about.php:245
+#: wp-admin/about.php:310
 msgid "<a href=\"%1$s\">Learn WordPress</a> is a free resource for new and experienced WordPress users. Learn is stocked with how-to videos on using various features in WordPress, <a href=\"%2$s\">interactive workshops</a> for exploring topics in-depth, and lesson plans for diving deep into specific areas of WordPress."
 msgstr "<a href=\"%1$s\">Learn WordPress</a> er en gratis ressource for nye og erfarne WordPress-brugere. Learn er fyldt med vejledningsvideoer om at bruge forskellige funktioner i WordPress, <a href=\"%2$s\">interaktive workshops</a> til at udforske emner i dybden og lektionsplaner til at dykke dybt ned i specifikke områder af WordPress."
 
@@ -1578,12 +1808,12 @@ msgid "<a href=\"https://wordpress.org/documentation/article/customizer/\">Docum
 msgstr "<a href=\"https://wordpress.org/documentation/article/customizer/\">Dokumentation om Tilpasser</a>"
 
 #. translators: The localized WordPress download URL.
-#: wp-admin/about.php:385
+#: wp-admin/about.php:450
 msgid "https://wordpress.org/download/"
 msgstr "https://da.wordpress.org/download/"
 
 #. translators: %s: The major version of WordPress for this branch.
-#: wp-admin/about.php:382
+#: wp-admin/about.php:447
 msgid "This is the final release of WordPress %s"
 msgstr "Dette er den endelige udgave af WordPress %s"
 
@@ -1903,12 +2133,12 @@ msgid "Reach out to WordPress Core developers to ensure you'll never have this p
 msgstr "Tag fat i WordPress Core-udviklere for at sikre, at du aldrig får dette problem igen."
 
 #. translators: 1: WordPress version number, 2: Link to update WordPress
-#: wp-admin/about.php:379
+#: wp-admin/about.php:444
 msgid "Important! Your version of WordPress (%1$s) will stop receiving security updates in the near future. To keep your site secure, please <a href=\"%2$s\">update to the latest version of WordPress</a>."
 msgstr "Vigtigt! Din version af WordPress (%1$s) vil ikke længere modtage sikkerhedsopdateringer i den nærmeste fremtid. For at holde dit websted sikkert, bedes du <a href=\"%2$s\">opdatere til den nyeste version af WordPress</a>."
 
 #. translators: 1: WordPress version number, 2: Link to update WordPress
-#: wp-admin/about.php:376
+#: wp-admin/about.php:441
 msgid "Important! Your version of WordPress (%1$s) is no longer supported, you will not receive any security updates for your website. To keep your site secure, please <a href=\"%2$s\">update to the latest version of WordPress</a>."
 msgstr "Vigtig! Din version af WordPress (%1$s) understøttes ikke længere, du vil ikke modtage sikkerhedsopdateringer til dit websted. For at holde dit websted sikkert skal du <a href=\"%2$s\">opdatere til den nyeste version af WordPress</a>."
 
@@ -1918,7 +2148,7 @@ msgid "https://make.wordpress.org/core/wordpress-%s-field-guide/"
 msgstr "https://make.wordpress.org/core/wordpress-%s-field-guide/"
 
 #. translators: %s: Version number.
-#: wp-admin/about.php:236
+#: wp-admin/about.php:301
 msgid "Learn more about WordPress %s"
 msgstr "Lær mere om WordPress %s"
 
@@ -2812,7 +3042,7 @@ msgstr "Tilføj applikationsadgangskode"
 msgid "Required to create an Application Password, but not to update the user."
 msgstr "Kræves for at oprette en applikation adgangskode, men ikke for at opdatere brugeren."
 
-#: wp-admin/about.php:320
+#: wp-admin/about.php:385
 msgid "Go to Updates"
 msgstr "Gå til opdateringer"
 
@@ -5920,7 +6150,8 @@ msgstr "Dette plugin virker ikke med dine versioner af WordPress og PHP."
 
 #. translators: %s: WordPress version number.
 #. translators: %s: WordPress version.
-#: wp-admin/about.php:21 wp-admin/about.php:78 wp-admin/about.php:103
+#: wp-admin/about.php:21 wp-admin/about.php:78 wp-admin/about.php:98
+#: wp-admin/about.php:123 wp-admin/about.php:143 wp-admin/about.php:168
 #: wp-admin/includes/update.php:321 wp-admin/index.php:119
 #: wp-admin/install.php:242 wp-admin/update-core.php:94 wp-admin/upgrade.php:96
 msgid "https://wordpress.org/documentation/wordpress-version/version-%s/"
@@ -7768,6 +7999,10 @@ msgstr "Uddrag er valgfrie håndlavede resumeer af dit indhold, der kan bruges i
 msgid "The Code mode allows you to enter HTML along with your post text. Note that &lt;p&gt; and &lt;br&gt; tags are converted to line breaks when switching to the Code editor to make it less cluttered. When you type, a single line break can be used instead of typing &lt;br&gt;, and two line breaks instead of paragraph tags. The line breaks are converted back to tags automatically."
 msgstr "Kodetilstand tillader dig at indtaste HTML sammen med din indlægstekst. Bemærk, at &lt;p&gt; og &lt;br&gt; tags konverteres til linjeskift, når du skifter til kodeeditoren for at gøre det mindre rodet. Når du skriver, kan et enkelt linjeskift bruges i stedet for at skrive &lt;br&gt;, og to linjeskift i stedet for afsnitstags. Linjeskiftene konverteres automatisk tilbage til tags."
 
+#: wp-admin/edit-form-advanced.php:287
+msgid "Visual mode gives you an editor that is similar to a word processor. Click the Extended Toolbar button to get a second row of controls."
+msgstr "Fuldskærmsvisning giver dig en editor, der ligner et tekstbehandlingsprogram. Klik på knappen Udvidet værktøjslinje for at få en sekundær række med kontroller."
+
 #: wp-admin/upload.php:117
 msgid "Error saving media file."
 msgstr "Kunne ikke gemme mediefil."
@@ -8172,7 +8407,7 @@ msgstr "(på nuværende tidspunkt sat til: %s)"
 
 #. translators: %s: WordPress version.
 #. translators: %s: WordPress version number.
-#: wp-admin/about.php:68 wp-admin/about.php:350
+#: wp-admin/about.php:133 wp-admin/about.php:415
 msgid "<strong>Version %s</strong> addressed one security issue."
 msgstr "<strong>Version %s</strong> tog hånd om ét sikkerhedsproblem."
 
@@ -8185,15 +8420,15 @@ msgstr "https://da.gravatar.com/"
 msgid "Profile Picture"
 msgstr "Profilbillede"
 
-#: wp-admin/about.php:63 wp-admin/about.php:347
+#: wp-admin/about.php:63 wp-admin/about.php:412
 msgid "Maintenance and Security Releases"
 msgstr "Vedligeholdelses- og sikkerhedsudgivelser"
 
-#: wp-admin/about.php:344
+#: wp-admin/about.php:409
 msgid "Security Releases"
 msgstr "Sikkerhedsudgivelser"
 
-#: wp-admin/about.php:341
+#: wp-admin/about.php:406
 msgid "Maintenance Releases"
 msgstr "Vedligeholdelsesudgivelser"
 
@@ -9638,6 +9873,14 @@ msgstr "Tap eller før musen over et hvilket som helst tema og klik derefter på
 msgid "The active theme is displayed highlighted as the first theme."
 msgstr "Det aktive tema vises fremhævet som det første tema."
 
+#: wp-admin/themes.php:135
+msgid "Click Customize for the active theme or Live Preview for any other theme to see a live preview."
+msgstr "Klik på Customize for det aktive tema eller Live Preview for ethvert andet tema for at se et live preview."
+
+#: wp-admin/themes.php:134
+msgid "Hover or tap to see Activate and Live Preview buttons."
+msgstr "Hold musen over eller tap for at se knapperne Aktiver og Live forhåndsvisning."
+
 #: wp-admin/themes.php:132
 msgid "This screen is used for managing your installed themes. Aside from the default theme(s) included with your WordPress installation, themes are designed and developed by third parties."
 msgstr "Dette skærmbillede bruges til at håndtere dine installerede temaer. Ud over standardtema(erne), som fulgte med din WordPress-installation, er her temaer designet og udviklet af tredjeparter."
@@ -9819,8 +10062,8 @@ msgstr "Ved %1$s oplevede dit websted en kritisk fejl mens opdateringen til Word
 msgid "WordPress %s is also now available."
 msgstr "Nu er også WordPress %s tilgængelig."
 
-#: wp-admin/includes/update-core.php:1619
-#: wp-admin/includes/update-core.php:1655
+#: wp-admin/includes/update-core.php:1620
+#: wp-admin/includes/update-core.php:1656
 msgid "The update cannot be installed because your site is unable to copy some files. This is usually due to inconsistent file permissions."
 msgstr "Opdateringen kan ikke installeres, fordi din hjemmeside ikke kan kopiere nogle filer. Det skyldes normalt inkonsekvente filtilladelser."
 
@@ -9935,7 +10178,7 @@ msgstr "Opdater oversættelser"
 msgid "Background updates"
 msgstr "Baggrundsopdateringer"
 
-#: wp-admin/includes/update-core.php:1722
+#: wp-admin/includes/update-core.php:1723
 msgid "There is not enough free disk space to complete the update."
 msgstr "Der er ikke nok ledig diskplads til at fuldføre opdateringen."
 
@@ -10013,7 +10256,7 @@ msgstr "Brugernavnet indeholder ugyldige tegn."
 msgid "Please provide a valid username."
 msgstr "Angiv venligst et gyldigt brugernavn."
 
-#: wp-admin/includes/update-core.php:1636
+#: wp-admin/includes/update-core.php:1637
 msgid "Copying the required files&#8230;"
 msgstr "Kopierer de nødvendige filer&#8230;"
 
@@ -10509,6 +10752,11 @@ msgstr "%s har taget over og redigerer i øjeblikket."
 msgid "Select a menu to edit:"
 msgstr "Vælg en menu du vil redigere:"
 
+#. translators: %s: URL to Upgrade Network screen.
+#: wp-admin/includes/ms.php:695
+msgid "Thank you for updating! Please visit the <a href=\"%s\">Upgrade Network</a> page to update all your sites."
+msgstr "Tak fordi du opdaterede! Gå venligst til <a href=\"%s\">Opdater netværk</a> siden for at opdatere alle dine websteder."
+
 #: wp-admin/setup-config.php:509
 msgid "All right, sparky! You&#8217;ve made it through this part of the installation. WordPress can now communicate with your database. If you are ready, time now to&hellip;"
 msgstr "Sådan, mester! Du har klaret dig igennem denne første del af installationen. WordPress kan nu kommunikere med din database. Hvis du er klar, så&hellip;"
@@ -10694,7 +10942,7 @@ msgid "Search engine visibility"
 msgstr "Søgemaskinesynlighed"
 
 #. translators: 1: WordPress version, 2: URL to About screen.
-#: wp-admin/includes/update-core.php:2024 wp-admin/update-core.php:923
+#: wp-admin/includes/update-core.php:2025 wp-admin/update-core.php:923
 msgid "Welcome to WordPress %1$s. You will be redirected to the About WordPress screen. If not, click <a href=\"%2$s\">here</a>."
 msgstr "Velkommen til WordPress %1$s. Du vil blive videresendt til Om WordPress siden. Klik <a href=\"%2$s\">her</a>, hvis du ikke videresendes."
 
@@ -11405,13 +11653,15 @@ msgstr "Vis værktøjslinje på webstedet"
 
 #. translators: %s: HelpHub URL.
 #. translators: %s: Documentation URL.
-#: wp-admin/about.php:75 wp-admin/about.php:100 wp-admin/about.php:373
+#: wp-admin/about.php:75 wp-admin/about.php:95 wp-admin/about.php:120
+#: wp-admin/about.php:140 wp-admin/about.php:165 wp-admin/about.php:438
 msgid "For more information, see <a href=\"%s\">the release notes</a>."
 msgstr "Hvis du vil vide mere, så læs <a href=\"%s\">udgivelsesnoterne</a>."
 
+#. translators: 1: WordPress version number, 2: Plural number of bugs.
 #. translators: 1: WordPress version number, 2: Plural number of bugs. More
 #. than one security issue.
-#: wp-admin/about.php:88 wp-admin/about.php:367
+#: wp-admin/about.php:108 wp-admin/about.php:153 wp-admin/about.php:432
 msgid "<strong>Version %1$s</strong> addressed some security issues and fixed %2$s bug."
 msgid_plural "<strong>Version %1$s</strong> addressed some security issues and fixed %2$s bugs."
 msgstr[0] "<strong>Version %1$s</strong> lukkede nogle sikkerhedshuller og rettede %2$s fejl."
@@ -11419,33 +11669,34 @@ msgstr[1] "<strong>Version %1$s</strong> lukkede nogle sikkerhedshuller og rette
 
 #. translators: 1: WordPress version number, 2: Plural number of bugs. Singular
 #. security issue.
-#: wp-admin/about.php:361
+#: wp-admin/about.php:426
 msgid "<strong>Version %1$s</strong> addressed a security issue and fixed %2$s bug."
 msgid_plural "<strong>Version %1$s</strong> addressed a security issue and fixed %2$s bugs."
 msgstr[0] "<strong>Version %1$s</strong> lukkede et sikkerhedshul og rettede %2$s fejl."
 msgstr[1] "<strong>Version %1$s</strong> lukkede et sikkerhedshul og rettede %2$s fejl."
 
 #. translators: 1: WordPress version number, 2: Plural number of bugs.
-#: wp-admin/about.php:355
+#: wp-admin/about.php:420
 msgid "<strong>Version %1$s</strong> addressed %2$s bug."
 msgid_plural "<strong>Version %1$s</strong> addressed %2$s bugs."
 msgstr[0] "<strong>Version %1$s</strong> rettede %2$s fejl."
 msgstr[1] "<strong>Version %1$s</strong> rettede %2$s fejl."
 
+#. translators: %s: WordPress version.
 #. translators: %s: WordPress version number.
-#: wp-admin/about.php:352
+#: wp-admin/about.php:68 wp-admin/about.php:88 wp-admin/about.php:417
 msgid "<strong>Version %s</strong> addressed some security issues."
 msgstr "<strong>Version %s</strong> tog sig af nogle sikkerhedsproblemer."
 
-#: wp-admin/about.php:346
+#: wp-admin/about.php:411
 msgid "Maintenance and Security Release"
 msgstr "Vedligeholdelse- og sikkerhedsudgivelse"
 
-#: wp-admin/about.php:343
+#: wp-admin/about.php:408
 msgid "Security Release"
 msgstr "Sikkerhedsudgivelse"
 
-#: wp-admin/about.php:340
+#: wp-admin/about.php:405
 msgid "Maintenance Release"
 msgstr "Vedligeholdelsesudgivelse"
 
@@ -11459,7 +11710,7 @@ msgid "This screen allows you to choose your permalink structure. You can choose
 msgstr "På dette skærmbillede kan du vælge din permalinkstruktur. Du kan vælge mellem gængse indstillinger eller oprette en brugerdefineret URL-struktur."
 
 #. translators: 1: WordPress version, 2: URL to About screen.
-#: wp-admin/includes/update-core.php:2032 wp-admin/update-core.php:931
+#: wp-admin/includes/update-core.php:2033 wp-admin/update-core.php:931
 msgid "Welcome to WordPress %1$s. <a href=\"%2$s\">Learn more</a>."
 msgstr "Velkommen til WordPress %1$s <a href=\"%2$s\">Læs mere</a>."
 
@@ -11718,11 +11969,15 @@ msgstr "<strong>Rediger</strong> tager dig til redigeringsskærmbilledet for ind
 msgid "Because this is a multisite installation, you may add accounts that already exist on the Network by specifying a username or email, and defining a role. For more options, such as specifying a password, you have to be a Network Administrator and use the hover link under an existing user&#8217;s name to Edit the user profile under Network Admin > All Users."
 msgstr "Da dette er en Multisite-installation, kan du tilføje konti, der allerede findes på netværket, ved at angive et brugernavn eller e-mailadresse, og tildele brugeren en rolle. For at få flere muligheder, såsom at angive en adgangskode, skal du være en netværksadministrator og føre markøren over linket til en eksisterende brugers navn. Derefter kan du gå til Rediger brugerprofil under Netværkadministrator > Alle brugere."
 
-#: wp-admin/about.php:327
+#: wp-admin/about.php:179
+msgid "Welcome to WordPress 7.1"
+msgstr "Velkommen til WordPress 7.1"
+
+#: wp-admin/about.php:392
 msgid "Go to Dashboard &rarr; Home"
 msgstr "Gå til Kontrolpanel &rarr; Forside"
 
-#: wp-admin/about.php:320
+#: wp-admin/about.php:385
 msgid "Go to Dashboard &rarr; Updates"
 msgstr "Tilbage til Kontrolpanel &rarr; Opdateringer"
 
@@ -13375,7 +13630,7 @@ msgid "User already exists. Password inherited."
 msgstr "Brugeren findes allerede. Adgangskode nedarvet."
 
 #: wp-admin/includes/class-wp-automatic-updater.php:529
-#: wp-admin/includes/update-core.php:2018 wp-admin/update-core.php:919
+#: wp-admin/includes/update-core.php:2019 wp-admin/update-core.php:919
 msgid "WordPress updated successfully."
 msgstr "WordPress blev opdateret uden problemer."
 
@@ -13404,7 +13659,7 @@ msgstr "WordPress-opdateringer"
 msgid "Edit menu item"
 msgstr "Rediger menupunkt"
 
-#: wp-admin/about.php:327
+#: wp-admin/about.php:392
 msgid "Go to Dashboard"
 msgstr "Gå til kontrolpanelet"
 
@@ -14475,7 +14730,7 @@ msgstr "Opdater til %s"
 msgid "You are using a development version (%1$s). Cool! Please <a href=\"%2$s\">stay updated</a>."
 msgstr "Du bruger en udviklingsversion (%1$s). Cool! Sørg for at <a href=\"%2$s\">forblive opdateret</a>."
 
-#: wp-admin/includes/update-core.php:1891
+#: wp-admin/includes/update-core.php:1892
 msgid "Upgrading database&#8230;"
 msgstr "Opgraderer database&#8230;"
 
@@ -15330,7 +15585,7 @@ msgid "Empty archive."
 msgstr "Tomt arkiv."
 
 #: wp-admin/includes/file.php:1836 wp-admin/includes/file.php:1995
-#: wp-admin/includes/file.php:2053 wp-admin/includes/update-core.php:1829
+#: wp-admin/includes/file.php:2053 wp-admin/includes/update-core.php:1830
 msgid "Could not copy file."
 msgstr "Filen kunne ikke kopieres."
 
@@ -15635,12 +15890,12 @@ msgid "The plugin is at the latest version."
 msgstr "Pluginet er den seneste version."
 
 #: wp-admin/includes/class-wp-upgrader.php:210
-#: wp-admin/includes/update-core.php:1776
+#: wp-admin/includes/update-core.php:1777
 msgid "Disabling Maintenance mode&#8230;"
 msgstr "Deaktiver vedligeholdelsestilstand&#8230;"
 
 #: wp-admin/includes/class-wp-upgrader.php:209
-#: wp-admin/includes/update-core.php:1627
+#: wp-admin/includes/update-core.php:1628
 msgid "Enabling Maintenance mode&#8230;"
 msgstr "Aktiverer vedligeholdelsestilstand&#8230;"
 
@@ -16154,7 +16409,7 @@ msgid "This comment is in the Trash. Please move it out of the Trash if you want
 msgstr "Denne kommentar er i papirkurven. Flyt den fra papirkurven, hvis du vil redigere den."
 
 #: wp-admin/comment.php:296 wp-admin/edit-comments.php:300
-#: wp-admin/includes/comment.php:56
+#: wp-admin/includes/comment.php:58
 msgid "Sorry, you are not allowed to edit comments on this post."
 msgstr "Du har desværre ikke tilladelse til at redigere kommentarer til dette indlæg."
 
