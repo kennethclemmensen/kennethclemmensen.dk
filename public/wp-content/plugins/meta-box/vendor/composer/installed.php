@@ -1,9 +1,9 @@
 <?php return array(
     'root' => array(
         'name' => 'wpmetabox/meta-box',
-        'pretty_version' => '5.15.5',
-        'version' => '5.15.5.0',
-        'reference' => '421cf60efd74e73f1ce3ad4e2fb659d1a94c0ec9',
+        'pretty_version' => '5.15.6',
+        'version' => '5.15.6.0',
+        'reference' => 'f0035f5f29ffe681406289036119e57b82784aab',
         'type' => 'wordpress-plugin',
         'install_path' => __DIR__ . '/../../',
         'aliases' => array(),
@@ -11,9 +11,9 @@
     ),
     'versions' => array(
         'wpmetabox/meta-box' => array(
-            'pretty_version' => '5.15.5',
-            'version' => '5.15.5.0',
-            'reference' => '421cf60efd74e73f1ce3ad4e2fb659d1a94c0ec9',
+            'pretty_version' => '5.15.6',
+            'version' => '5.15.6.0',
+            'reference' => 'f0035f5f29ffe681406289036119e57b82784aab',
             'type' => 'wordpress-plugin',
             'install_path' => __DIR__ . '/../../',
             'aliases' => array(),
