@@ -1,6 +1,6 @@
 {
   "require-dev": {
-    "lucatume/wp-browser": "^4.7.2"
+    "lucatume/wp-browser": "^4.7.3"
   },
   "scripts": {
     "test": "codecept codeception:run --config=tests/wpbrowser/codeception.yml EndToEnd && codecept codeception:run --config=tests/wpbrowser/codeception.yml Integration"
