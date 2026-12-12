@@ -1,15 +1,32 @@
-# Translation of WordPress - 7.1.x - Development - Administration - Network Admin in Danish
-# This file is distributed under the same license as the WordPress - 7.1.x - Development - Administration - Network Admin package.
+# Translation of WordPress - 7.2.x - Development - Administration - Network Admin in Danish
+# This file is distributed under the same license as the WordPress - 7.2.x - Development - Administration - Network Admin package.
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-11-21 06:36:09+0000\n"
+"PO-Revision-Date: 2026-11-22 02:50:16+0000\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Generator: GlotPress/4.1.0\n"
 "Language: da_DK\n"
-"Project-Id-Version: WordPress - 7.1.x - Development - Administration - Network Admin\n"
+"Project-Id-Version: WordPress - 7.2.x - Development - Administration - Network Admin\n"
+
+#: wp-admin/network/users.php:289
+msgid "You can sort the table by clicking on any of the table headings."
+msgstr "Du kan sortere tabellen ved at klikke på en af tabeloverskrifterne."
+
+#: wp-admin/network/sites.php:32
+msgid "This is the main table of all sites on this network."
+msgstr "Dette er hovedtabellen for alle websteder på dette netværk."
+
+#. translators: %s: New network admin email address.
+#: wp-admin/network/settings.php:184
+msgid "The network admin email address has not been updated yet. Please check the inbox at %s for a confirmation email."
+msgstr "Netværksadministratorens e-mailadresse er endnu ikke blevet opdateret. Tjek indbakken på %s for en bekræftelsesmail."
+
+#: wp-admin/network/settings.php:165
+msgid "Network admin email updated."
+msgstr "Netværksadministratorens e-mail er opdateret."
 
 #: wp-admin/network/users.php:343
 msgid "No users were deleted because no user was selected for content reassignment."
@@ -53,17 +70,17 @@ msgstr "Du er ved at markere webstedet %s til sletning."
 msgid "You are about to remove the deletion flag from the site %s."
 msgstr "Du er ved at fjerne sletningsflaget fra webstedet %s."
 
-#: wp-admin/includes/class-wp-ms-sites-list-table.php:796
+#: wp-admin/includes/class-wp-ms-sites-list-table.php:737
 msgid "Flag for Deletion"
 msgstr "Flag til sletning"
 
-#: wp-admin/includes/class-wp-ms-sites-list-table.php:785
+#: wp-admin/includes/class-wp-ms-sites-list-table.php:726
 msgctxt "site"
 msgid "Remove Deletion Flag"
 msgstr "Fjern sletningsflag"
 
 #. translators: %s: Number of sites.
-#: wp-admin/includes/class-wp-ms-sites-list-table.php:265
+#: wp-admin/includes/class-wp-ms-sites-list-table.php:257
 msgid "Flagged for Deletion <span class=\"count\">(%s)</span>"
 msgid_plural "Flagged for Deletion <span class=\"count\">(%s)</span>"
 msgstr[0] "Markeret til sletning <span class=\"count\">(%s)</span>"
@@ -90,7 +107,7 @@ msgstr "Slet dette websted permanent"
 msgid "Visit to go to the front-end of the live site."
 msgstr "Besøg for at se selve webstedets forside, som det ser ud nu."
 
-#: wp-admin/network/settings.php:64
+#: wp-admin/network/settings.php:70
 msgid "<a href=\"https://developer.wordpress.org/advanced-administration/multisite/admin/settings/\">Documentation on Network Settings</a>"
 msgstr "<a href=\"https://developer.wordpress.org/advanced-administration/multisite/admin/settings/\">Dokumentation om netværksindstillinger</a>"
 
@@ -110,27 +127,27 @@ msgstr "https://developer.wordpress.org/advanced-administration/server/web-serve
 msgid "Missing site title."
 msgstr "Manglende titel på webstedet."
 
-#: wp-admin/includes/class-wp-ms-users-list-table.php:218
+#: wp-admin/includes/class-wp-ms-users-list-table.php:225
 msgid "Table ordered by User Registered Date."
 msgstr "Tabel sorteret efter brugerregistreret dato."
 
-#: wp-admin/includes/class-wp-ms-themes-list-table.php:358
+#: wp-admin/includes/class-wp-ms-themes-list-table.php:371
 msgid "Table ordered by Theme Name."
 msgstr "Tabel sorteret efter tema navn."
 
-#: wp-admin/includes/class-wp-ms-sites-list-table.php:427
+#: wp-admin/includes/class-wp-ms-sites-list-table.php:400
 msgid "Table ordered by Site Registered Date."
 msgstr "Tabel sorteret efter webstedsregistreret dato."
 
-#: wp-admin/includes/class-wp-ms-sites-list-table.php:426
+#: wp-admin/includes/class-wp-ms-sites-list-table.php:399
 msgid "Table ordered by Last Updated."
 msgstr "Tabel sorteret efter sidst opdateret."
 
-#: wp-admin/includes/class-wp-ms-sites-list-table.php:421
+#: wp-admin/includes/class-wp-ms-sites-list-table.php:394
 msgid "Table ordered by Site Path."
 msgstr "Tabel sorteret efter webstedssti."
 
-#: wp-admin/includes/class-wp-ms-sites-list-table.php:418
+#: wp-admin/includes/class-wp-ms-sites-list-table.php:391
 msgid "Table ordered by Site Domain Name."
 msgstr "Tabel sorteret efter websteds domænenavn."
 
@@ -164,12 +181,12 @@ msgid "You should back up your existing %1$s and %2$s files."
 msgstr "Du bør tage backup af de nuværende %1$s og %2$s filer."
 
 #. translators: %s: Theme name.
-#: wp-admin/includes/class-wp-ms-themes-list-table.php:759
+#: wp-admin/includes/class-wp-ms-themes-list-table.php:772
 msgid "Visit theme site for %s"
 msgstr "Besøg tema webstedet for %s"
 
 #. translators: %s: Theme name.
-#: wp-admin/includes/class-wp-ms-themes-list-table.php:772
+#: wp-admin/includes/class-wp-ms-themes-list-table.php:785
 msgid "Child theme of %s"
 msgstr "Undertema til %s"
 
@@ -178,7 +195,7 @@ msgctxt "site"
 msgid "Public"
 msgstr "Offentlig"
 
-#: wp-admin/includes/class-wp-ms-sites-list-table.php:308
+#: wp-admin/includes/class-wp-ms-sites-list-table.php:300
 msgctxt "site"
 msgid "Not spam"
 msgstr "Ikke spam"
@@ -201,13 +218,13 @@ msgstr[1] "%s temaer opdateres automatisk."
 msgid "Sorry, you are not allowed to change themes automatic update settings."
 msgstr "Beklager, du har ikke tilladelse til at ændre automatiske opdateringsindstillinger for temaer."
 
-#: wp-admin/includes/class-wp-ms-themes-list-table.php:328
+#: wp-admin/includes/class-wp-ms-themes-list-table.php:341
 msgid "No themes are currently available."
 msgstr "Der er i øjeblikket ingen tilgængelige temaer."
 
-#: wp-admin/includes/class-wp-ms-sites-list-table.php:526
-#: wp-admin/includes/class-wp-ms-sites-list-table.php:551
-#: wp-admin/includes/class-wp-ms-users-list-table.php:346
+#: wp-admin/includes/class-wp-ms-sites-list-table.php:476
+#: wp-admin/includes/class-wp-ms-sites-list-table.php:493
+#: wp-admin/includes/class-wp-ms-users-list-table.php:347
 msgid "Y/m/d g:i:s a"
 msgstr "Y/m/d G:i:s"
 
@@ -217,7 +234,7 @@ msgid "It seems your network is running with Nginx web server. <a href=\"%s\">Le
 msgstr "Det ser ud til dit netværk kører med Nginx webserver. <a href=\"%s\">Få mere at vide om yderligere konfiguration</a>."
 
 #. translators: %s: Number of sites.
-#: wp-admin/includes/class-wp-ms-sites-list-table.php:258
+#: wp-admin/includes/class-wp-ms-sites-list-table.php:250
 msgctxt "sites"
 msgid "Spam <span class=\"count\">(%s)</span>"
 msgid_plural "Spam <span class=\"count\">(%s)</span>"
@@ -225,28 +242,28 @@ msgstr[0] "Spam <span class=\"count\">(%s)</span>"
 msgstr[1] "Spam <span class=\"count\">(%s)</span>"
 
 #. translators: %s: Number of sites.
-#: wp-admin/includes/class-wp-ms-sites-list-table.php:252
+#: wp-admin/includes/class-wp-ms-sites-list-table.php:244
 msgid "Mature <span class=\"count\">(%s)</span>"
 msgid_plural "Mature <span class=\"count\">(%s)</span>"
 msgstr[0] "Voksenindhold <span class=\"count\">(%s)</span>"
 msgstr[1] "Voksenindhold <span class=\"count\">(%s)</span>"
 
 #. translators: %s: Number of sites.
-#: wp-admin/includes/class-wp-ms-sites-list-table.php:246
+#: wp-admin/includes/class-wp-ms-sites-list-table.php:238
 msgid "Archived <span class=\"count\">(%s)</span>"
 msgid_plural "Archived <span class=\"count\">(%s)</span>"
 msgstr[0] "Arkiveret <span class=\"count\">(%s)</span>"
 msgstr[1] "Arkiveret <span class=\"count\">(%s)</span>"
 
 #. translators: %s: Number of sites.
-#: wp-admin/includes/class-wp-ms-sites-list-table.php:240
+#: wp-admin/includes/class-wp-ms-sites-list-table.php:232
 msgid "Public <span class=\"count\">(%s)</span>"
 msgid_plural "Public <span class=\"count\">(%s)</span>"
 msgstr[0] "Offentlig <span class=\"count\">(%s)</span>"
 msgstr[1] "Offentlig <span class=\"count\">(%s)</span>"
 
 #. translators: %s: Number of sites.
-#: wp-admin/includes/class-wp-ms-sites-list-table.php:233
+#: wp-admin/includes/class-wp-ms-sites-list-table.php:225
 msgctxt "sites"
 msgid "All <span class=\"count\">(%s)</span>"
 msgid_plural "All <span class=\"count\">(%s)</span>"
@@ -254,14 +271,14 @@ msgstr[0] "Alle <span class=\"count\">(%s)</span>"
 msgstr[1] "Alle <span class=\"count\">(%s)</span>"
 
 #. translators: %s: Number of themes.
-#: wp-admin/includes/class-wp-ms-themes-list-table.php:420
+#: wp-admin/includes/class-wp-ms-themes-list-table.php:433
 msgctxt "themes"
 msgid "Update Available <span class=\"count\">(%s)</span>"
 msgid_plural "Update Available <span class=\"count\">(%s)</span>"
 msgstr[0] "Opdatering tilgængelig <span class=\"count\">(%s)</span>"
 msgstr[1] "Opdateringer tilgængelige <span class=\"count\">(%s)</span>"
 
-#: wp-admin/includes/class-wp-ms-sites-list-table.php:675
+#: wp-admin/includes/class-wp-ms-sites-list-table.php:616
 msgid "Main"
 msgstr "Hovedwebsted"
 
@@ -282,12 +299,12 @@ msgstr "Du er ved at slette følgende websteder:"
 msgid "User could not be added to this site."
 msgstr "Bruger kunne ikke tilføjes til dette websted."
 
-#: wp-admin/network/site-new.php:288
+#: wp-admin/network/site-new.php:293
 msgid "The username and a link to set the password will be mailed to this email address."
 msgstr "Brugernavn og et link til at angive en adgangskode vil blive sendt til denne e-mailadresse."
 
-#. translators: %s: New network admin email.
-#: wp-admin/network/settings.php:177
+#. translators: %s: New network admin email address.
+#: wp-admin/network/settings.php:213
 msgid "There is a pending change of the network admin email to %s."
 msgstr "Der er en afventende ændring af e-mailadressen til netværksadministratoren %s."
 
@@ -299,12 +316,12 @@ msgstr "Installation i underdomæne"
 msgid "Sub-directory Installation"
 msgstr "Installation i undermappe"
 
-#: wp-admin/includes/class-wp-ms-themes-list-table.php:965
+#: wp-admin/includes/class-wp-ms-themes-list-table.php:982
 msgid "Active Child Theme"
 msgstr "Aktivt undertema"
 
 #. translators: %s: File size in kilobytes.
-#: wp-admin/network/settings.php:438
+#: wp-admin/network/settings.php:470
 msgid "%s KB"
 msgstr "%s KB"
 
@@ -338,11 +355,11 @@ msgstr "Du har desværre ikke tilladelse til at tilføje websteder til dette net
 msgid "Sorry, you are not allowed to edit this site."
 msgstr "Du har desværre ikke tilladelse til at redigere dette websted."
 
-#: wp-admin/network/settings.php:385
+#: wp-admin/network/settings.php:417
 msgid "The email address of the first comment author on a new site."
 msgstr "E-mailadressen på den første, der har kommenteret på et nyt websted."
 
-#: wp-admin/network/settings.php:381
+#: wp-admin/network/settings.php:413
 msgid "First Comment Email"
 msgstr "E-mailadresse på første kommentar"
 
@@ -366,7 +383,7 @@ msgctxt "theme"
 msgid "%1$s by %2$s"
 msgstr "%1$s af %2$s"
 
-#: wp-admin/network/site-new.php:230
+#: wp-admin/network/site-new.php:235
 msgid "Only lowercase letters (a-z), numbers, and hyphens are allowed."
 msgstr "Kun små bogstaver (a-z), tal og bindestreger er tilladt."
 
@@ -419,64 +436,64 @@ msgstr "Det ser ud som om Apache %s modulet ikke er installeret."
 msgid "Please make sure the Apache %s module is installed as it will be used at the end of this installation."
 msgstr "Sørg venligst for at Apache %s modulet er installeret, da det skal bruges til sidst i denne installation."
 
-#: wp-admin/includes/class-wp-ms-users-list-table.php:196
-#: wp-admin/includes/class-wp-ms-users-list-table.php:218
+#: wp-admin/includes/class-wp-ms-users-list-table.php:197
+#: wp-admin/includes/class-wp-ms-users-list-table.php:225
 msgctxt "user"
 msgid "Registered"
 msgstr "Oprettet"
 
 #. translators: Number of users.
-#: wp-admin/includes/class-wp-ms-users-list-table.php:159
+#: wp-admin/includes/class-wp-ms-users-list-table.php:171
 msgid "Super Admin <span class=\"count\">(%s)</span>"
 msgid_plural "Super Admins <span class=\"count\">(%s)</span>"
 msgstr[0] "Superadministrator <span class=\"count\">(%s)</span>"
 msgstr[1] "Superadministratorer <span class=\"count\">(%s)</span>"
 
-#: wp-admin/includes/class-wp-ms-users-list-table.php:117
+#: wp-admin/includes/class-wp-ms-users-list-table.php:121
 msgctxt "user"
 msgid "Not spam"
 msgstr "Ikke spam"
 
-#: wp-admin/includes/class-wp-ms-users-list-table.php:116
+#: wp-admin/includes/class-wp-ms-users-list-table.php:120
 msgctxt "user"
 msgid "Mark as spam"
 msgstr "Marker som spam"
 
-#: wp-admin/includes/class-wp-ms-themes-list-table.php:765
+#: wp-admin/includes/class-wp-ms-themes-list-table.php:778
 msgid "Visit Theme Site"
 msgstr "Besøg temaets websted"
 
-#: wp-admin/includes/class-wp-ms-themes-list-table.php:722
+#: wp-admin/includes/class-wp-ms-themes-list-table.php:735
 msgid "Broken Theme:"
 msgstr "Ødelagt tema:"
 
 #. translators: %s: Theme name.
-#: wp-admin/includes/class-wp-ms-themes-list-table.php:628
+#: wp-admin/includes/class-wp-ms-themes-list-table.php:641
 msgid "Network Disable %s"
 msgstr "Deaktiver %s på netværk"
 
 #. translators: %s: Theme name.
-#: wp-admin/includes/class-wp-ms-themes-list-table.php:625
+#: wp-admin/includes/class-wp-ms-themes-list-table.php:638
 msgid "Disable %s"
 msgstr "Deaktiver %s"
 
 #. translators: %s: Theme name.
-#: wp-admin/includes/class-wp-ms-themes-list-table.php:602
+#: wp-admin/includes/class-wp-ms-themes-list-table.php:615
 msgid "Network Enable %s"
 msgstr "Aktiver %s på netværk"
 
 #. translators: %s: Theme name.
-#: wp-admin/includes/class-wp-ms-themes-list-table.php:599
+#: wp-admin/includes/class-wp-ms-themes-list-table.php:612
 msgid "Enable %s"
 msgstr "Aktiver %s"
 
-#: wp-admin/includes/class-wp-ms-themes-list-table.php:487
-#: wp-admin/includes/class-wp-ms-themes-list-table.php:635
+#: wp-admin/includes/class-wp-ms-themes-list-table.php:500
+#: wp-admin/includes/class-wp-ms-themes-list-table.php:648
 msgid "Network Disable"
 msgstr "Deaktiver netværk"
 
 #. translators: %s: Number of themes.
-#: wp-admin/includes/class-wp-ms-themes-list-table.php:429
+#: wp-admin/includes/class-wp-ms-themes-list-table.php:442
 msgctxt "themes"
 msgid "Broken <span class=\"count\">(%s)</span>"
 msgid_plural "Broken <span class=\"count\">(%s)</span>"
@@ -484,7 +501,7 @@ msgstr[0] "Ødelagt <span class=\"count\">(%s)</span>"
 msgstr[1] "Ødelagte <span class=\"count\">(%s)</span>"
 
 #. translators: %s: Number of themes.
-#: wp-admin/includes/class-wp-ms-themes-list-table.php:411
+#: wp-admin/includes/class-wp-ms-themes-list-table.php:424
 msgctxt "themes"
 msgid "Disabled <span class=\"count\">(%s)</span>"
 msgid_plural "Disabled <span class=\"count\">(%s)</span>"
@@ -492,7 +509,7 @@ msgstr[0] "Deaktiveret <span class=\"count\">(%s)</span>"
 msgstr[1] "Deaktiveret <span class=\"count\">(%s)</span>"
 
 #. translators: %s: Number of themes.
-#: wp-admin/includes/class-wp-ms-themes-list-table.php:402
+#: wp-admin/includes/class-wp-ms-themes-list-table.php:415
 msgctxt "themes"
 msgid "Enabled <span class=\"count\">(%s)</span>"
 msgid_plural "Enabled <span class=\"count\">(%s)</span>"
@@ -500,59 +517,54 @@ msgstr[0] "Aktiveret <span class=\"count\">(%s)</span>"
 msgstr[1] "Aktiveret <span class=\"count\">(%s)</span>"
 
 #. translators: %s: Number of themes.
-#: wp-admin/includes/class-wp-ms-themes-list-table.php:393
+#: wp-admin/includes/class-wp-ms-themes-list-table.php:406
 msgctxt "themes"
 msgid "All <span class=\"count\">(%s)</span>"
 msgid_plural "All <span class=\"count\">(%s)</span>"
 msgstr[0] "Alle <span class=\"count\">(%s)</span>"
 msgstr[1] "Alle <span class=\"count\">(%s)</span>"
 
-#: wp-admin/includes/class-wp-ms-themes-list-table.php:326
+#: wp-admin/includes/class-wp-ms-themes-list-table.php:339
 msgid "No themes found."
 msgstr "Ingen temaer fundet."
 
-#: wp-admin/includes/class-wp-ms-sites-list-table.php:820
+#: wp-admin/includes/class-wp-ms-sites-list-table.php:761
 msgctxt "verb; site"
 msgid "Archive"
 msgstr "Arkiv"
 
-#: wp-admin/includes/class-wp-ms-sites-list-table.php:809
+#: wp-admin/includes/class-wp-ms-sites-list-table.php:750
 msgid "Unarchive"
 msgstr "Fjern fra arkiv"
 
-#: wp-admin/includes/class-wp-ms-sites-list-table.php:530
+#: wp-admin/includes/class-wp-ms-sites-list-table.php:479
 msgid "Never"
 msgstr "Aldrig"
 
-#. translators: 1: Site title, 2: Site tagline.
-#: wp-admin/includes/class-wp-ms-sites-list-table.php:502
-msgid "%1$s &#8211; %2$s"
-msgstr "%1$s &#8211; %2$s"
-
-#: wp-admin/includes/class-wp-ms-sites-list-table.php:388
-#: wp-admin/includes/class-wp-ms-sites-list-table.php:427
+#: wp-admin/includes/class-wp-ms-sites-list-table.php:361
+#: wp-admin/includes/class-wp-ms-sites-list-table.php:400
 #: wp-admin/network/site-info.php:191
 msgctxt "site"
 msgid "Registered"
 msgstr "Oprettet"
 
-#: wp-admin/includes/class-wp-ms-sites-list-table.php:387
-#: wp-admin/includes/class-wp-ms-sites-list-table.php:426
+#: wp-admin/includes/class-wp-ms-sites-list-table.php:360
+#: wp-admin/includes/class-wp-ms-sites-list-table.php:399
 #: wp-admin/network/site-info.php:195
 msgid "Last Updated"
 msgstr "Sidst opdateret"
 
-#: wp-admin/includes/class-wp-ms-sites-list-table.php:833
+#: wp-admin/includes/class-wp-ms-sites-list-table.php:774
 msgctxt "site"
 msgid "Not Spam"
 msgstr "Ikke spam"
 
-#: wp-admin/includes/class-wp-ms-sites-list-table.php:307
+#: wp-admin/includes/class-wp-ms-sites-list-table.php:299
 msgctxt "site"
 msgid "Mark as spam"
 msgstr "Marker som spam"
 
-#: wp-admin/includes/class-wp-ms-sites-list-table.php:218
+#: wp-admin/includes/class-wp-ms-sites-list-table.php:210
 msgid "No sites found."
 msgstr "Ingen websteder fundet."
 
@@ -562,7 +574,7 @@ msgid "Mature"
 msgstr "Voksenindhold"
 
 #: wp-admin/includes/class-wp-ms-sites-list-table.php:39
-#: wp-admin/includes/class-wp-ms-sites-list-table.php:844
+#: wp-admin/includes/class-wp-ms-sites-list-table.php:785
 #: wp-admin/network/site-info.php:204
 msgctxt "site"
 msgid "Spam"
@@ -578,7 +590,7 @@ msgid "A password reset link will be sent to the user via email."
 msgstr "Et link til nulstilling af adgangskoden vil blive sendt til brugeren via e-mail."
 
 #. translators: 1: NOBLOGREDIRECT, 2: wp-config.php
-#: wp-admin/network/settings.php:223
+#: wp-admin/network/settings.php:255
 msgid "If registration is disabled, please set %1$s in %2$s to a URL you will redirect visitors to if they visit a non-existent site."
 msgstr "Hvis registrering er deaktiveret, så sæt venligst %1$s i %2$s til en URL, som du vil viderestille besøgende til, hvis de besøger et ikke eksisterende websted."
 
@@ -671,11 +683,11 @@ msgstr "Du er ved at fjerne webstedet %s fra arkivet."
 msgid "The requested site does not exist."
 msgstr "Det anmodede websted findes ikke."
 
-#: wp-admin/includes/class-wp-ms-sites-list-table.php:420
+#: wp-admin/includes/class-wp-ms-sites-list-table.php:393
 msgid "Path"
 msgstr "Sti"
 
-#: wp-admin/includes/class-wp-ms-sites-list-table.php:417
+#: wp-admin/includes/class-wp-ms-sites-list-table.php:390
 msgid "Domain"
 msgstr "domæne"
 
@@ -730,11 +742,11 @@ msgid "Delete Themes"
 msgstr "Slet temaer"
 
 #. translators: Hidden accessibility text.
-#: wp-admin/network/settings.php:445
+#: wp-admin/network/settings.php:477
 msgid "Size in kilobytes"
 msgstr "Størrelse i kilobytes"
 
-#: wp-admin/network/settings.php:427
+#: wp-admin/network/settings.php:459
 msgid "Allowed file types. Separate types by spaces."
 msgstr "Tilladte filtyper. Separer typer med mellemrum."
 
@@ -821,15 +833,15 @@ msgstr "Undermappe netværk er måske ikke helt kompatible med brugertilpassede 
 msgid "Add the designated lines of code to wp-config.php (just before <code>/*...stop editing...*/</code>) and <code>.htaccess</code> (replacing the existing WordPress rules)."
 msgstr "Tilføj de viste linjer kode i din wp-config.php (lige før <code>/*...stop editing...*/</code>) og <code>.htaccess</code> (erstat alle eksisterende WordPress-regler)."
 
-#: wp-admin/network/settings.php:457
+#: wp-admin/network/settings.php:489
 msgid "Language Settings"
 msgstr "Sprogindstillinger"
 
-#: wp-admin/network/settings.php:249
+#: wp-admin/network/settings.php:281
 msgid "Allow site administrators to add new users to their site via the \"Users &rarr; Add User\" page"
 msgstr "Tillad webstedsadministratorer at tilføje nye brugere til deres websted via siden \"Brugere &rarr; Tilføj bruger"
 
-#: wp-admin/network/settings.php:58
+#: wp-admin/network/settings.php:64
 msgid "Super admins can no longer be added on the Options screen. You must now go to the list of existing users on Network Admin > Users and click on Username or the Edit action link below that name. This goes to an Edit User page where you can check a box to grant super admin privileges."
 msgstr "Superadministratorer kan ikke længere tilføjes i skærmbilledet Indstillinger. Du skal gå til listen over eksisterende brugere under Netværkets administrator > Brugere og klikke på et brugernavn eller rediger-linket under navnet. Det fører til en rediger bruger side, hvor du kan sætte flueben i en boks, der giver superadministrator rettigheder."
 
@@ -862,7 +874,7 @@ msgid "Site options updated."
 msgstr "Webstedets indstillinger er blevet opdateret."
 
 #. translators: 1: Dashboard URL, 2: Network admin edit URL.
-#: wp-admin/network/site-new.php:174
+#: wp-admin/network/site-new.php:179
 msgid "Site added. <a href=\"%1$s\">Visit Dashboard</a> or <a href=\"%2$s\">Edit Site</a>"
 msgstr "Websted tilføjet. <a href=\"%1$s\">Gå til Kontrolpanel</a> eller <a href=\"%2$s\">Rediger websted</a>"
 
@@ -954,7 +966,7 @@ msgstr "Et Rediger link til en separat Rediger websted skærmbillede."
 msgid "Add Site takes you to the screen for adding a new site to the network. You can search for a site by Name, ID number, or IP address. Screen Options allows you to choose how many sites to display on one page."
 msgstr "Tilføj websted fører dig til skærmen for at tilføje et nyt websted til netværket. Du kan søge efter et websted ved navn, ID-nummer eller IP-adresse. Skærmindstillinger giver dig mulighed for at vælge, hvor mange websteder der skal vises på én side."
 
-#: wp-admin/network/settings.php:247
+#: wp-admin/network/settings.php:279
 msgid "Add Users"
 msgstr "Tilknyt brugere"
 
@@ -1018,7 +1030,7 @@ msgstr "Din e-mailadresse."
 msgid "What would you like to call your network?"
 msgstr "Hvad ønsker du at kalde dit netværk?"
 
-#: wp-admin/includes/network.php:379 wp-admin/network/settings.php:159
+#: wp-admin/includes/network.php:379 wp-admin/network/settings.php:196
 msgid "Network Title"
 msgstr "Netværkstitel"
 
@@ -1142,7 +1154,7 @@ msgstr "Deaktiver, Arkiver og Spam som fører til en bekræftelses-side. Disse h
 msgid "Hovering over each site reveals seven options (three for the primary site):"
 msgstr "Hold musen over et websted og du får syv valgmuligheder (tre for hovedsiden):"
 
-#: wp-admin/network/settings.php:52
+#: wp-admin/network/settings.php:58
 msgid "Operational settings has fields for the network&#8217;s name and admin email."
 msgstr "Operationelle indstillinger har felter til netværkets navn og administrator e-mail."
 
@@ -1154,7 +1166,7 @@ msgstr "Med massehandling kan du permanent slette udvalgte brugere eller tilføj
 msgid "You can also go to the user&#8217;s profile page by clicking on the individual username."
 msgstr "Du kan også gå til brugerens profilside ved at klikke på brugernavnet."
 
-#: wp-admin/network/settings.php:55
+#: wp-admin/network/settings.php:61
 msgid "Upload settings control the size of the uploaded files and the amount of available upload space for each site. You can change the default value for specific sites when you edit a particular site. Allowed file types are also listed (space separated only)."
 msgstr "Upload indstillinger bestemmer størrelsen af uploadede filer og mængden af tilgængelig upload-plads til hvert websted. Du kan ændre standardindstillingen for de enkelte websteder, når du redigerer dem. Tilladte filtyper er også listet (adskilt med mellemrum)."
 
@@ -1165,10 +1177,6 @@ msgstr "Du kan gøre en eksisterende bruger til superadministrator ved at gå in
 #: wp-admin/network/user-new.php:23
 msgid "Users who are signed up to the network without a site are added as subscribers to the main or primary dashboard site, giving them profile pages to manage their accounts. These users will only see Dashboard and My Sites in the main navigation until a site is created for them."
 msgstr "Brugere, der er tilmeldt til netværket uden et websted, er tilføjet som abonnenter på hovedwebstedet i kontrolpanelet, og de vil have en profilside, hvor de kan håndtere deres brugerkonto. Disse brugere vil kun se Kontrolpanelet og Mine websteder i hovednavigationen indtil et websted er oprettet til dem."
-
-#: wp-admin/network/users.php:289
-msgid "You can sort the table by clicking on any of the table headings and switch between list and excerpt views by using the icons above the users list."
-msgstr "Du kan sortere tabellen ved at klikke på en af tabeloverskrifterne og skifte mellem liste- og uddragsvisning ved hjælp af ikonerne ovenover brugerlisten."
 
 #: wp-admin/network/users.php:286
 msgid "This table shows all users across the network and the sites to which they are assigned."
@@ -1190,23 +1198,19 @@ msgstr "Hvis netværkets administrator deaktiverer et tema der er i brug, kan de
 msgid "This screen enables and disables the inclusion of themes available to choose in the Appearance menu for each site. It does not activate or deactivate which theme a site is currently using."
 msgstr "Dette skærmbillede aktiverer og deaktiverer rækken af temaer, der kan vælges under menupunktet Udseende for hvert websted. Det er ikke muligt, på dette skærmbillede, at aktivere eller deaktivere det tema et givent websted bruger i øjeblikket."
 
-#: wp-admin/network/sites.php:32
-msgid "This is the main table of all sites on this network. Switch between list and excerpt views by using the icons above the right side of the table."
-msgstr "Dette er hovedoversigten over alle websteder på dette netværk. Skift mellem liste- og uddragsvisning ved hjælp af ikonerne foroven i tabellens højre side."
-
-#: wp-admin/network/settings.php:57
+#: wp-admin/network/settings.php:63
 msgid "Menu setting enables/disables the plugin menus from appearing for non super admins, so that only super admins, not site admins, have access to activate plugins."
 msgstr "Menuindstillingen aktiverer/deaktiverer pluginmenuer til at vises for ikke-superadministratorer, så det kun er superadministratorer, ikke webstedadministratorer, der har adgang til at aktivere plugins."
 
-#: wp-admin/network/settings.php:54
+#: wp-admin/network/settings.php:60
 msgid "New site settings are defaults applied when a new site is created in the network. These include welcome email for when a new site or user account is registered, and what&#8127;s put in the first post, page, comment, comment author, and comment URL."
 msgstr "Indstillingerne for Nyt websted er nogle standardindstillinger, der anvendes, når et nyt websted er oprettet i netværket. Disse omfatter en velkomstmail for når et nyt websted eller brugerkonto er oprettet, samt ordlyden af det første indlæg, side, kommentar, kommentarforfatter og kommentar-URL."
 
-#: wp-admin/network/settings.php:53
+#: wp-admin/network/settings.php:59
 msgid "Registration settings can disable/enable public signups. If you let others sign up for a site, install spam plugins. Spaces, not commas, should separate names banned as sites for this network."
 msgstr "Oprettelsesindstillingerne kan slå offentlige tilmeldinger til eller fra. Hvis du lader andre tilmelde sig til et websted, skal du installere spam-plugins. Mellemrum, og ikke kommaer, bør adskille navnene på de websteder, der er blokeret i netværket."
 
-#: wp-admin/network/settings.php:51
+#: wp-admin/network/settings.php:57
 msgid "This screen sets and changes options for the network as a whole. The first site is the main site in the network and network options are pulled from that original site&#8217;s options."
 msgstr "Dette skærmbillede indstiller og ændrer mulighederne for hele netværket. Det første websted i netværket er hovedwebstedet og er det vigtigste websted i netværket. Alle netværkets indstillinger bliver hentet fra dette oprindelige websted."
 
@@ -1219,11 +1223,11 @@ msgstr "Følgende ord er reserveret til brug af WordPress-funktioner og kan ikke
 msgid "If your browser does not start loading the next page automatically, click this link:"
 msgstr "Hvis din browser ikke automatisk begynder indlæsning af næste side, klik på dette link:"
 
-#: wp-admin/network/settings.php:312
+#: wp-admin/network/settings.php:344
 msgid "If you want to ban domains from site registrations. One domain per line."
 msgstr "Hvis du ønsker at blokere domæner fra at blive oprettet. Et domæne per linje."
 
-#: wp-admin/network/settings.php:292
+#: wp-admin/network/settings.php:324
 msgid "If you want to limit site registrations to certain domains. One domain per line."
 msgstr "Hvis du ønsker at begrænse oprettelser fra bestemte domæner. Et domæne per linje."
 
@@ -1271,32 +1275,32 @@ msgstr "Du har desværre ikke tilladelse til at ændre det nuværende websted."
 msgid "There was an error creating the user."
 msgstr "Der opstod en fejl under oprettelsen af brugeren."
 
-#: wp-admin/network/settings.php:423
+#: wp-admin/network/settings.php:455
 msgid "Upload file types"
 msgstr "Upload filtyper"
 
 #. translators: %s: Number of megabytes to limit uploads to.
-#: wp-admin/network/settings.php:408
+#: wp-admin/network/settings.php:440
 msgid "Limit total size of files uploaded to %s MB"
 msgstr "Begræns den samlede størrelse af filer uploadet til %s MB"
 
-#: wp-admin/network/settings.php:394
+#: wp-admin/network/settings.php:426
 msgid "The URL for the first comment on a new site."
 msgstr "URL'en for den første kommentar på et nyt websted."
 
-#: wp-admin/network/settings.php:376
+#: wp-admin/network/settings.php:408
 msgid "The author of the first comment on a new site."
 msgstr "Forfatteren af den første kommentar på et nyt websted."
 
-#: wp-admin/network/settings.php:367
+#: wp-admin/network/settings.php:399
 msgid "The first comment on a new site."
 msgstr "Den første kommentar på et nyt websted."
 
-#: wp-admin/network/settings.php:357
+#: wp-admin/network/settings.php:389
 msgid "The first page on a new site."
 msgstr "Den første side på et nyt websted."
 
-#: wp-admin/network/settings.php:347
+#: wp-admin/network/settings.php:379
 msgid "The first post on a new site."
 msgstr "Det første indlæg på et nyt websted."
 
@@ -1304,39 +1308,39 @@ msgstr "Det første indlæg på et nyt websted."
 msgid "All done!"
 msgstr "Helt færdig!"
 
-#: wp-admin/network/settings.php:217
+#: wp-admin/network/settings.php:249
 msgid "Both sites and user accounts can be registered"
 msgstr "Både websteder og brugerkonti kan registreres"
 
-#: wp-admin/network/settings.php:216
+#: wp-admin/network/settings.php:248
 msgid "Logged in users may register new sites"
 msgstr "Brugere, der er logget ind, kan oprette nye websteder"
 
-#: wp-admin/network/settings.php:215
+#: wp-admin/network/settings.php:247
 msgid "User accounts may be registered"
 msgstr "Brugerkonti kan registreres"
 
-#: wp-admin/network/settings.php:214
+#: wp-admin/network/settings.php:246
 msgid "Registration is disabled"
 msgstr "Registrering er deaktiveret"
 
-#: wp-admin/network/settings.php:509
+#: wp-admin/network/settings.php:541
 msgid "Enable administration menus"
 msgstr "Aktiver administrationsmenuer"
 
-#: wp-admin/network/settings.php:399
+#: wp-admin/network/settings.php:431
 msgid "Upload Settings"
 msgstr "Indstillinger for upload"
 
-#: wp-admin/network/settings.php:318
+#: wp-admin/network/settings.php:350
 msgid "New Site Settings"
 msgstr "Indstillinger for nye websteder"
 
-#: wp-admin/network/settings.php:200
+#: wp-admin/network/settings.php:232
 msgid "Registration Settings"
 msgstr "Indstillinger for oprettelser"
 
-#: wp-admin/network/settings.php:156
+#: wp-admin/network/settings.php:193
 msgid "Operational Settings"
 msgstr "Operationelle indstillinger"
 
@@ -1352,85 +1356,85 @@ msgstr "Manglende eller ugyldig webstedsadresse."
 msgid "Next Sites"
 msgstr "Næste websteder"
 
-#: wp-admin/network/settings.php:402
+#: wp-admin/network/settings.php:434
 msgid "Site upload space"
 msgstr "Webstedets upload-plads"
 
-#: wp-admin/network/settings.php:327
+#: wp-admin/network/settings.php:359
 msgid "The welcome email sent to new site owners."
 msgstr "Den velkomst e-mail der sendes til nye ejere af websteder."
 
-#: wp-admin/network/settings.php:267
+#: wp-admin/network/settings.php:299
 msgid "Users are not allowed to register these sites. Separate names by spaces."
 msgstr "Brugerne har ikke tilladelse til at oprette disse websteder. Adskil navne med mellemrum."
 
-#: wp-admin/network/settings.php:242
+#: wp-admin/network/settings.php:274
 msgid "Send the network admin an email notification every time someone registers a site or user account"
 msgstr "Send netværkets administrator en notifikation via e-mail, hver gang nogen registrerer et websted eller en brugerkonto."
 
-#: wp-admin/includes/network.php:388 wp-admin/network/settings.php:166
+#: wp-admin/includes/network.php:388 wp-admin/network/settings.php:203
 msgid "Network Admin Email"
 msgstr "Netværksadministratorens e-mail"
 
-#: wp-admin/network/site-new.php:288
+#: wp-admin/network/site-new.php:293
 msgid "A new user will be created if the above email address is not in the database."
 msgstr "En ny bruger vil blive oprettet hvis ovennævnte e-mailadresse ikke findes i databasen."
 
-#: wp-admin/network/site-new.php:280
+#: wp-admin/network/site-new.php:285
 msgid "Admin Email"
 msgstr "Administrator e-mail"
 
-#: wp-admin/network/menu.php:58 wp-admin/network/site-new.php:182
-#: wp-admin/network/site-new.php:192 wp-admin/network/site-new.php:300
+#: wp-admin/network/menu.php:58 wp-admin/network/site-new.php:187
+#: wp-admin/network/site-new.php:197 wp-admin/network/site-new.php:305
 #: wp-admin/network/sites.php:405
 msgid "Add Site"
 msgstr "Tilføj websted"
 
-#: wp-admin/network/settings.php:460
+#: wp-admin/network/settings.php:492
 msgid "Default Language"
 msgstr "Standardsprog"
 
-#: wp-admin/network/settings.php:433
+#: wp-admin/network/settings.php:465
 msgid "Max upload file size"
 msgstr "Maksimal størrelse på filer der uploades"
 
-#: wp-admin/network/settings.php:390
+#: wp-admin/network/settings.php:422
 msgid "First Comment URL"
 msgstr "Første kommentar-URL"
 
-#: wp-admin/network/settings.php:372
+#: wp-admin/network/settings.php:404
 msgid "First Comment Author"
 msgstr "Første kommentar forfatter"
 
-#: wp-admin/network/settings.php:362
+#: wp-admin/network/settings.php:394
 msgid "First Comment"
 msgstr "Første kommentar"
 
-#: wp-admin/network/settings.php:352
+#: wp-admin/network/settings.php:384
 msgid "First Page"
 msgstr "Første side"
 
-#: wp-admin/network/settings.php:337
+#: wp-admin/network/settings.php:369
 msgid "The welcome email sent to new users."
 msgstr "Den velkomst e-mail der sendes til nye brugere."
 
-#: wp-admin/network/settings.php:332
+#: wp-admin/network/settings.php:364
 msgid "Welcome User Email"
 msgstr "Velkomst til bruger e-mail"
 
-#: wp-admin/network/settings.php:322
+#: wp-admin/network/settings.php:354
 msgid "Welcome Email"
 msgstr "Velkomst e-mail"
 
-#: wp-admin/network/settings.php:298
+#: wp-admin/network/settings.php:330
 msgid "Banned Email Domains"
 msgstr "Blokerede e-maildomæner"
 
-#: wp-admin/network/settings.php:273
+#: wp-admin/network/settings.php:305
 msgid "Limited Email Registrations"
 msgstr "Begrænsning i oprettelser i forhold til e-mailadresser"
 
-#: wp-admin/network/settings.php:254
+#: wp-admin/network/settings.php:286
 msgid "Banned Names"
 msgstr "Blokerede navne"
 
@@ -1438,11 +1442,11 @@ msgstr "Blokerede navne"
 msgid "Add New User"
 msgstr "Tilføj ny bruger"
 
-#: wp-admin/network/settings.php:235
+#: wp-admin/network/settings.php:267
 msgid "Registration notification"
 msgstr "Besked om oprettelser"
 
-#: wp-admin/network/settings.php:202
+#: wp-admin/network/settings.php:234
 msgid "Allow new registrations"
 msgstr "Tillad nye registreringer"
 
