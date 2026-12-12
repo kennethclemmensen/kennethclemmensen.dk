@@ -5,7 +5,7 @@ Description: The plugin for the site
 Version: 1.0
 Author: Kenneth Clemmensen
 Author URI: https://kennethclemmensen.dk
-Requires at least: 7.1
+Requires at least: 7.2
 Requires PHP: 8.6
 Domain Path: /languages
 */
