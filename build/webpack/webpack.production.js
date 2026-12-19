@@ -1,7 +1,8 @@
 import { merge } from 'webpack-merge';
 import common from './webpack.common.js';
 import TerserPlugin from 'terser-webpack-plugin';
-import CssMinimizerPlugin from 'css-minimizer-webpack-plugin';
+import MinimizerPlugin from 'minimizer-webpack-plugin';
+import webpack from 'webpack';
 
 /**
  * Production configuration for Webpack.
@@ -16,7 +17,12 @@ export default merge(common, {
     optimization: {
         minimize: true,
         minimizer: [
-            new CssMinimizerPlugin(),
+            new MinimizerPlugin({
+                test: /\.(?:[cm]?css)(\?.*)?$/i,
+                minify: [
+                    { implementation: webpack.css.cssMinify }
+                ]
+            }),
             new TerserPlugin({
                 extractComments: false,
                 terserOptions: {
