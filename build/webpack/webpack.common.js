@@ -25,6 +25,7 @@ export default {
      * https://webpack.js.org/concepts/output/
      */
     output: {
+        allowOutside: true,
         filename: '[name].js',
         path: path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../../public/wp-content/themes/kennethclemmensen/dist')
     },
